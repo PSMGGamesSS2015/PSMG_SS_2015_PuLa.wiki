@@ -1,8 +1,8 @@
-#Überblick#
-##Design Verlauf#	
+#Überblick
+##Design Verlauf	
 *Version 1: [2015-05-09]
-##Vision Statement#	
-###Game Design Logline##
+##Vision Statement#
+###Game Design Logline#
 PaLu ist ein Jump and Run Game, bei dem der Spieler in verschiedene Charaktere schlüpfen muss, um spannende Challenges zu lösen und so das Spielziel zu erreichen. 
 ###Zusammenfassung des Game Design###
 Hauptcharaktere des Spieles sind ein Puma namens Pablo und ein Lama namens Ludwig. Die Ausgangssituation stellt sich so dar, dass Ludwig auf einer Farm in Peru lebt, Pablo dagegen in der Wildnis Perus zuhause ist. Bei seinem nächtlichen Beutegang dringt Pablo in die Farm ein und hat sich als Beute bereits Ludwig ausgesucht. Als er zum alles entscheidenden Sprung ansetzen will, werden Pablo und Ludwig vom Blitz getroffen und finden sich wieder an einem ihnen fremden Ort – im Körper des jeweils anderen. Schnell stellen sie fest, dass sie sich in einem Tempel befinden und von nun an zusammenarbeiten müssen, um im eigenen Körper in ihre Heimat zurückkehren zu können.
@@ -44,15 +44,15 @@ Gewonnen ist das Spiel, wenn der Spieler den Zaubertrankkessel gefunden hat und 
 Zu klären: Wann ist das Spiel verloren?
 
 ##Controls#
-*Keyboard W - Bewegungsimpuls vorwärts
-*Keyboard A - Bewegungsimpuls links
-*Keyboard S - Bewegungsimpuls rechts
-*Keyboard D - Bremsen
-*Keyboard „Space“ - Springen
-*Keyboard E - Charaktere tauschen
-*Mouse „Left“ -	Blickrichtung nach links
-*Mouse „Right“ - Blickrichtung nach rechts
-*Mouse „on Click Left“ - Schießen (funktioniert nur beim Lama)
+-Keyboard W - Bewegungsimpuls vorwärts
+-Keyboard A - Bewegungsimpuls links
+-Keyboard S - Bewegungsimpuls rechts
+-Keyboard D - Bremsen
+-Keyboard „Space“ - Springen
+-Keyboard E - Charaktere tauschen
+-Mouse „Left“ -	Blickrichtung nach links
+-Mouse „Right“ - Blickrichtung nach rechts
+-Mouse „on Click Left“ - Schießen (funktioniert nur beim Lama)
 
 ##Spielmodi#
 Es handelt sich um ein Jump and Run Game, bei dem in verschiedenen Challenges auch Geschicklichkeit und Intelligenz des Spielers auf die Probe gestellt werden.  
