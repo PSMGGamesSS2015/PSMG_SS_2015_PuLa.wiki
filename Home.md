@@ -112,9 +112,13 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 
 ###Sprint 3#
 ###Abwesenheit#
-*  Mai:	*23.05.2015: Maike, Hans, Marcus, *  24.05.2015 – 27.05.2015: Hans
-*  Juni:	*  18.06.2015 – 22.06.2015: Julia
-*  Juli:	*  24.07.2015: Julia
+*  Mai:	
+         *23.05.2015: Maike, Hans, Marcus, 
+         *  24.05.2015 – 27.05.2015: Hans
+*  Juni:	
+        *  18.06.2015 – 22.06.2015: Julia
+*  Juli:	
+        *  24.07.2015: Julia
 	*  26.07.2015	Maike, Hans, Marcus
 	*  27.07.2015 – 31.07.2015	Maike
 	*  30.07.2015 – 31.07.2015	Julia
