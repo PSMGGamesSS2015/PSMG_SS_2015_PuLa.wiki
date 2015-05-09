@@ -30,11 +30,11 @@ Für das Lama sind die Mechaniken Laufen, Springen, Treten und Schießen/Spucken
 Die zentrale Mechanik des Spiels ist allerdings das Tauschen der Charaktere.
   
 ##Spielobjekte#
-*Puma
-*Lama
-*Tempelwächter
-*Items (noch genauer zu bestimmen)
-*Zaubertrankkessel
+* Puma
+* Lama
+* Tempelwächter
+* Items (noch genauer zu bestimmen)
+* Zaubertrankkessel
 
 ##Regelwerk#
 Das Regelwerk ist abhängig von den Challenges. Diese werden in Sprint 2 konzipiert. 
@@ -44,15 +44,15 @@ Gewonnen ist das Spiel, wenn der Spieler den Zaubertrankkessel gefunden hat und 
 Zu klären: Wann ist das Spiel verloren?
 
 ##Controls#
--Keyboard W - Bewegungsimpuls vorwärts
--Keyboard A - Bewegungsimpuls links
--Keyboard S - Bewegungsimpuls rechts
--Keyboard D - Bremsen
--Keyboard „Space“ - Springen
--Keyboard E - Charaktere tauschen
--Mouse „Left“ -	Blickrichtung nach links
--Mouse „Right“ - Blickrichtung nach rechts
--Mouse „on Click Left“ - Schießen (funktioniert nur beim Lama)
+* Keyboard W - Bewegungsimpuls vorwärts
+* Keyboard A - Bewegungsimpuls links
+* Keyboard S - Bewegungsimpuls rechts
+* Keyboard D - Bremsen
+* Keyboard „Space“ - Springen
+* Keyboard E - Charaktere tauschen
+* Mouse „Left“ -	Blickrichtung nach links
+* Mouse „Right“ - Blickrichtung nach rechts
+* Mouse „on Click Left“ - Schießen (funktioniert nur beim Lama)
 
 ##Spielmodi#
 Es handelt sich um ein Jump and Run Game, bei dem in verschiedenen Challenges auch Geschicklichkeit und Intelligenz des Spielers auf die Probe gestellt werden.  
@@ -80,23 +80,23 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 #Management#
 ##Aufgabenverteilung#
 ###Hans-Martin Schuller#
-*Code
-*Konzept
+*  Code
+*  Konzept
 
 ###Julia Grötsch#
-*Projektmanagement
-*Audio – Koordination
-*Konzept
+*  Projektmanagement
+*  Audio – Koordination
+*  Konzept
 
 ###Maike Schmargendorf#
-*3D – Modellierung
-*Optik
-*Konzept
+*  3D – Modellierung
+*  Optik
+*  Konzept
 
 ###Marcus Beck#
-*3D-Modellierung
-*Optik
-*Konzept
+*  3D-Modellierung
+*  Optik
+*  Konzept
 
 ##Projektplan#
 ###Sprint 1#
@@ -104,19 +104,19 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 *Kernmechanik
 
 ###Sprint 2#
-*Player Movement komplettieren
-*Spielwelt entstehen lassen
-*Konzept für Challenges erstellen
-*Items und Inventar: Konzept und Design
-*Konzept für Tempelwächter + Prototyp
+*  Player Movement komplettieren
+*  Spielwelt entstehen lassen
+*  Konzept für Challenges erstellen
+*  Items und Inventar: Konzept und Design
+*  Konzept für Tempelwächter + Prototyp
 
 ###Sprint 3#
 ###Abwesenheit#
-*Mai:	*23.05.2015: Maike, Hans, Marcus, *24.05.2015 – 27.05.2015: Hans
-*Juni:	*18.06.2015 – 22.06.2015: Julia
-*Juli:	*24.07.2015: Julia
-	*26.07.2015	Maike, Hans, Marcus
-	*27.07.2015 – 31.07.2015	Maike
-	*30.07.2015 – 31.07.2015	Julia
-*August	01.08.2015: Maike
+*  Mai:	**23.05.2015: Maike, Hans, Marcus, **  24.05.2015 – 27.05.2015: Hans
+*  Juni:	**  18.06.2015 – 22.06.2015: Julia
+*  Juli:	**  24.07.2015: Julia
+	**  26.07.2015	Maike, Hans, Marcus
+	**  27.07.2015 – 31.07.2015	Maike
+	**  30.07.2015 – 31.07.2015	Julia
+*  August	01.08.2015: Maike
 
