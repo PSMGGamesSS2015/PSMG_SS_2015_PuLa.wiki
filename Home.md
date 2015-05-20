@@ -1,6 +1,7 @@
 #Überblick
 ##Design Verlauf	
 *Version 1: [2015-05-09]
+*Version 2: [2015-05-20]
 ##Vision Statement#
 ###Game Design Logline#
 PaLu ist ein Jump and Run Game, bei dem der Spieler in verschiedene Charaktere schlüpfen muss, um spannende Challenges zu lösen und so das Spielziel zu erreichen. 
@@ -37,11 +38,12 @@ Die zentrale Mechanik des Spiels ist allerdings das Tauschen der Charaktere.
 * Zaubertrankkessel
 
 ##Regelwerk#
-Das Regelwerk ist abhängig von den Challenges. Diese werden in Sprint 2 konzipiert. 
+### Challenge 1#
+Der Spieler muss, um in den nächsten Raum zu gelangen, eine Treppe überwinden. Bei dieser Treppe fehlen allerdings zwei Treppenstufen, welche in die Tempelwand eingefahren sind. In dem Raum befinden sich zudem drei Vasen. Diese muss der Spieler zerstören, um an den Inhalt zu gelangen. Zum zerstören der Vasen ist lediglich das Lama fähig, der Spieler muss seine Rolle einnehmen. Das Lama muss nun die Vasen kaputtschießen, dabei stellt sich heraus, dass in einer der Vasen kein Inhalt, in der zweiten ein Tempelwächter, und in der dritten Vase ein Schalter versteckt ist. Dieser Schalter muss nun betätigt werden, er wird die beiden fehlenden Treppenstufen aktivieren.  Der Puma kann nun über die Treppe zu einem weiteren Schalter gelangen, durch dessen Aktivierung die Tür geöffnet wird. Nun können die beiden in Level zwei vorrücken.
 
 ##Gewinnbedingungen#
 Gewonnen ist das Spiel, wenn der Spieler den Zaubertrankkessel gefunden hat und alle für den Trank benötigten Zutaten eingesammelt hat.
-Zu klären: Wann ist das Spiel verloren?
+Verloren ist das Spiel, wenn der Spieler Schaden durch die Tempelwächter nimmt.    Der Spieler hat 3(5) Leben durch sich nähernde Feinde wird Energie verbraucht. Ist die Energie aus, verliert der Spieler ein Leben und muss das Level neu  starten. Sind alle Leben verbraucht, muss das komplette Spiel neu gestartet werden
 
 ##Controls#
 * Keyboard W - Bewegungsimpuls vorwärts
@@ -58,6 +60,7 @@ Zu klären: Wann ist das Spiel verloren?
 Es handelt sich um ein Jump and Run Game, bei dem in verschiedenen Challenges auch Geschicklichkeit und Intelligenz des Spielers auf die Probe gestellt werden.  
 
 ##Levels#
+siehe Regelwerk
 #Spielwelt#
 ##Spielcharaktere#
 Der Spieler nimmt im Laufe des Spiels zwei verschiedene Charaktere ein. Eigentlich wollte Pablo Ludwig gerade verspeisen, doch eine fatale Wendung des Schicksals hat sie aneinander gebunden, und so müssen sie ihre natürliche Abneigung gegeneinander ablegen und zusammen zu Helden werden.   
@@ -67,6 +70,9 @@ Pablo, der eigentlich Puma ist und schnell laufen, hoch springen, hoch klettern 
 
 ###Ludwig#
 Ludwig ist ein schlaues, gutmütiges Lama, das nun plötzlich im Körper eines Pumas steckt und dadurch zu seiner Klugheit noch ausgezeichnete körperliche Fähigkeiten erhält.  
+
+###Tempelwächter#
+Die Tempelwächter beschützen den Tempel vor  Eindringlingen. Sie fügen den Spielern Schaden zu, indem sie sich nähern. Der Spieler verliert dadurch Energie. Diese wird ihm durch einen Balken angezeigt, ist der Balken leer, verliert der Spieler ein von 3(5) Leben und muss das Level neu starten.
 
 ##Handlungsverlauf#
 Zu Beginn des Spiels  befinden sich Ludwig und Pablo in einem ihnen unbekannten Raum, aus dem eine Tür hinausführt. Um diese zu öffnen müssen sie eine Aufgabe lösen.
@@ -111,6 +117,15 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 *  Konzept für Tempelwächter + Prototyp
 
 ###Sprint 3#
+5.2.3	Sprint 3
+•	Musik&Sounds
+•	Items und Assets fertigstellen
+•	Scripting und Design für Level 2
+•	Konzept für Challenges
+•	Design Puma und Lama fertigstellen
+•	GIT-Issues besser verwalten
+•	evtl. End-Level
+
 ###Abwesenheit#
 *  Mai:	
          *23.05.2015: Maike, Hans, Marcus, 
@@ -123,4 +138,3 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 	*  27.07.2015 – 31.07.2015	Maike
 	*  30.07.2015 – 31.07.2015	Julia
 *  August	01.08.2015: Maike
-
