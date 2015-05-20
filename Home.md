@@ -117,14 +117,14 @@ Das Spiel findet in einem Azteken-Tempel statt. Dieser besteht aus dunkleren und
 *  Konzept für Tempelwächter + Prototyp
 
 ###Sprint 3#
-5.2.3	Sprint 3
-•	Musik&Sounds
-•	Items und Assets fertigstellen
-•	Scripting und Design für Level 2
-•	Konzept für Challenges
-•	Design Puma und Lama fertigstellen
-•	GIT-Issues besser verwalten
-•	evtl. End-Level
+
+*  Musik&Sounds
+*  Items und Assets fertigstellen
+*  Scripting und Design für Level 2
+*  Konzept für Challenges
+*  Design Puma und Lama fertigstellen
+*  GIT-Issues besser verwalten
+*  evtl. End-Level
 
 ###Abwesenheit#
 *  Mai:	
